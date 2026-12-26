@@ -26,4 +26,4 @@ Perfil IT Junior centrado en **infraestructura crítica**, **automatización** y
 
 📚 Preparando Cisco CCNA 200-301 | Buscando prácticas en Infraestructura / Ciberseguridad".
 
-LinkedIn: 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO-AQUI)
